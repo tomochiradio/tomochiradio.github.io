@@ -100,6 +100,27 @@
       ]
     },
     {
+      "id": "wmx3fpoco",
+      "title": "ともッチ🥚試作１号",
+      "status": "public",
+      "url": "https://tomochiradio.github.io/tomocchi/",
+      "thumb": "images/mx3fq3zbnov.jpg",
+      "tags": [
+        "試作",
+        "ブラウザ",
+        "嫁",
+        "ペット",
+        "ゲーム"
+      ],
+      "blocks": [
+        {
+          "type": "link",
+          "label": "ともッチ🥚試作１号",
+          "url": "https://tomochiradio.github.io/tomocchi/"
+        }
+      ]
+    },
+    {
       "id": "wmwx79hly",
       "title": "ぽよんリズム♪♪",
       "status": "public",
@@ -283,27 +304,6 @@
         {
           "type": "text",
           "text": "配信を見ながら、視聴者のみんなでビンゴが遊べるTwitch拡張機能です。\nブラウザを開かなくても、Twitchの画面上のアイコンから「カードをもらう」を押すだけで、1枚無料で参加できます。\n動物ビンゴなど、見た目を切り替えて遊べるようにしています。\n\nTwitchの審査を通過し、私の配信ですでに遊んでいます。ほかの配信者さんも使えるように、公開に向けて準備中です。"
-        }
-      ]
-    },
-    {
-      "id": "wmx3fpoco",
-      "title": "ともッチ🥚試作１号",
-      "status": "public",
-      "url": "https://tomochiradio.github.io/tomocchi/",
-      "thumb": "images/mx3fq3zbnov.jpg",
-      "tags": [
-        "試作",
-        "ブラウザ",
-        "嫁",
-        "ペット",
-        "ゲーム"
-      ],
-      "blocks": [
-        {
-          "type": "link",
-          "label": "ともッチ🥚試作１号",
-          "url": "https://tomochiradio.github.io/tomocchi/"
         }
       ]
     }
