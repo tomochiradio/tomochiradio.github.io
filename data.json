@@ -114,6 +114,10 @@
       ],
       "blocks": [
         {
+          "type": "text",
+          "text": "ある日、「ともッチ」がお嫁に来たよ！\nお世話をして、なかよくなろう！\n試作版・チート機能あり。"
+        },
+        {
           "type": "link",
           "label": "ともッチ🥚試作１号",
           "url": "https://tomochiradio.github.io/tomocchi/"
